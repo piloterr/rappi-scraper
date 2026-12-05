@@ -221,7 +221,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `offers[].store_name` | string |  |
 | `offers[].has_discount` | boolean |  |
 | `offers[].price_display` | string |  |
-| `offers[].original_price` | object |  |
+| `offers[].original_price` | null |  |
 | `category` | string |  |
 | `currency` | string |  |
 | `in_stock` | boolean |  |
@@ -389,12 +389,12 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].has_discount` | boolean |  |
 | `results[].price_display` | string |  |
 | `results[].shipping_cost` | integer |  |
-| `results[].original_price` | object |  |
+| `results[].original_price` | null |  |
 | `results[].store_promotion` | string |  |
 | `results[].has_free_shipping` | boolean |  |
 | `results[].master_product_id` | integer |  |
 | `pagination` | object |  |
-| `pagination.next` | object |  |
+| `pagination.next` | null |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
 
