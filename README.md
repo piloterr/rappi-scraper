@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Rappi Product API](#rappi-product-api) | `/v2/rappi/product` | 1 | Fetch one Rappi Mexico product, including the primary store price and the other store offers. The primary price can differ from a search card. |
-| [Rappi Search API](#rappi-search-api) | `/v2/rappi/search` | 1 | Search Rappi Mexico on rappi.com.mx. The city resolves to Mexico City. Each row is one store offer, and next is null. |
+| [Rappi Product API](#rappi-product-api) | `/v2/rappi/product` | 100 | Fetch one Rappi Mexico product, including the primary store price and the other store offers. The primary price can differ from a search card. |
+| [Rappi Search API](#rappi-search-api) | `/v2/rappi/search` | 100 | Search Rappi Mexico on rappi.com.mx. The city resolves to Mexico City. Each row is one store offer, and next is null. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Fetch one Rappi Mexico product, including the primary store price and the other store offers. The primary price can differ from a search card.
 
-`GET | POST https://api.piloterr.com/v2/rappi/product` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/rappi/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -237,7 +237,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Rappi Mexico on rappi.com.mx. The city resolves to Mexico City. Each row is one store offer, and next is null.
 
-`GET | POST https://api.piloterr.com/v2/rappi/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/rappi/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -440,7 +440,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/rappi/product` **1**, `/v2/rappi/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/rappi/product` **100**, `/v2/rappi/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Rappi API return?
 
